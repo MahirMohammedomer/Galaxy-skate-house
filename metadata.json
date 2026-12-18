@@ -1,0 +1,6 @@
+{
+  "name": "Galaxy Skate",
+  "description": "Fast skate rental and snack management app for Galaxy Skate with live countdowns, customer photo identification, overdue alerts, and offline-first sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
